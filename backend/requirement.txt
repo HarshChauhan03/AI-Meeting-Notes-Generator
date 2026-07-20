@@ -1,0 +1,60 @@
+# ==========================
+# FastAPI
+# ==========================
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+python-multipart==0.0.20
+
+# ==========================
+# Streamlit Frontend
+# ==========================
+streamlit==1.47.1
+requests==2.32.4
+
+# ==========================
+# Google Gemini
+# ==========================
+google-generativeai==0.8.5
+
+# ==========================
+# LangChain
+# ==========================
+langchain==0.3.27
+langchain-core==0.3.72
+langchain-community==0.3.27
+langchain-google-genai==2.1.8
+
+# ==========================
+# Vector Database
+# ==========================
+faiss-cpu==1.11.0.post1
+
+# ==========================
+# Document Processing
+# ==========================
+PyMuPDF==1.26.3
+python-docx==1.2.0
+
+# ==========================
+# Environment Variables
+# ==========================
+python-dotenv==1.1.1
+pydantic==2.11.7
+pydantic-settings==2.10.1
+
+# ==========================
+# Data Validation
+# ==========================
+email-validator==2.2.0
+
+# ==========================
+# Logging & Utilities
+# ==========================
+rich==14.1.0
+tqdm==4.67.1
+
+# ==========================
+# Optional (Future Features)
+# ==========================
+pandas==2.3.1
+numpy==2.3.1
